@@ -1,2 +1,3 @@
 This is file 1 - initial content
 Added second line in file1
+Final update in file1
